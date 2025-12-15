@@ -1,0 +1,7 @@
+{
+  "name": "GestureCraft 3D",
+  "description": "Control a 3D environment using real-time hand gestures via webcam. Move, scale, and rotate objects with your bare hands.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
